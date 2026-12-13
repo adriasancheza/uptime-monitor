@@ -1044,34 +1044,34 @@
     },
     {
       "date": "2026-12-13",
-      "totalChecks": 1,
+      "totalChecks": 2,
       "successfulChecks": 1,
-      "uptimePercent": 100,
-      "averageLatencyMs": 128,
+      "uptimePercent": 50,
+      "averageLatencyMs": 5065,
       "minLatencyMs": 128,
-      "maxLatencyMs": 128,
-      "lastStatusCode": 200,
-      "lastCheckedAt": "2026-12-13T08:02:49.303Z",
-      "lastTlsDaysToExpiry": 75,
+      "maxLatencyMs": 10002,
+      "lastStatusCode": null,
+      "lastCheckedAt": "2026-12-13T23:58:18.919Z",
+      "lastTlsDaysToExpiry": 74,
       "incidents": 0
     }
   ],
   "incidentState": {
-    "consecutiveFailures": 0,
+    "consecutiveFailures": 1,
     "isDown": false,
     "issueNumber": null,
-    "downSince": null
+    "downSince": "2026-12-13T23:58:18.919Z"
   },
   "lastResult": {
     "name": "Quote Builder demo",
     "url": "https://adriasancheza.github.io/quote-builder/",
-    "timestamp": "2026-12-13T08:02:49.303Z",
-    "ok": true,
-    "statusCode": 200,
-    "responseTimeMs": 128,
-    "error": null,
+    "timestamp": "2026-12-13T23:58:18.919Z",
+    "ok": false,
+    "statusCode": null,
+    "responseTimeMs": 10002,
+    "error": "Request timed out after 10000ms",
     "tls": {
-      "daysToExpiry": 75,
+      "daysToExpiry": 74,
       "validTo": "2027-02-26T23:45:44.000Z"
     }
   }
