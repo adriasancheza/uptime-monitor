@@ -1161,14 +1161,14 @@
     },
     {
       "date": "2026-12-25",
-      "totalChecks": 3,
-      "successfulChecks": 3,
+      "totalChecks": 4,
+      "successfulChecks": 4,
       "uptimePercent": 100,
-      "averageLatencyMs": 359,
-      "minLatencyMs": 310,
+      "averageLatencyMs": 316,
+      "minLatencyMs": 188,
       "maxLatencyMs": 435,
       "lastStatusCode": 200,
-      "lastCheckedAt": "2026-12-25T16:58:05.251Z",
+      "lastCheckedAt": "2026-12-25T21:50:13.474Z",
       "lastTlsDaysToExpiry": 34,
       "incidents": 0
     }
@@ -1182,10 +1182,10 @@
   "lastResult": {
     "name": "Website",
     "url": "https://adriasancheza.com",
-    "timestamp": "2026-12-25T16:58:05.251Z",
+    "timestamp": "2026-12-25T21:50:13.474Z",
     "ok": true,
     "statusCode": 200,
-    "responseTimeMs": 310,
+    "responseTimeMs": 188,
     "error": null,
     "tls": {
       "daysToExpiry": 34,
