@@ -1161,14 +1161,14 @@
     },
     {
       "date": "2026-12-27",
-      "totalChecks": 3,
-      "successfulChecks": 3,
+      "totalChecks": 4,
+      "successfulChecks": 4,
       "uptimePercent": 100,
       "averageLatencyMs": 132,
       "minLatencyMs": 86,
       "maxLatencyMs": 164,
       "lastStatusCode": 200,
-      "lastCheckedAt": "2026-12-27T16:45:18.471Z",
+      "lastCheckedAt": "2026-12-27T21:13:18.024Z",
       "lastTlsDaysToExpiry": 61,
       "incidents": 0
     }
@@ -1182,10 +1182,10 @@
   "lastResult": {
     "name": "Quote Builder demo",
     "url": "https://adriasancheza.github.io/quote-builder/",
-    "timestamp": "2026-12-27T16:45:18.471Z",
+    "timestamp": "2026-12-27T21:13:18.024Z",
     "ok": true,
     "statusCode": 200,
-    "responseTimeMs": 164,
+    "responseTimeMs": 132,
     "error": null,
     "tls": {
       "daysToExpiry": 61,
