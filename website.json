@@ -3,19 +3,6 @@
   "url": "https://adriasancheza.com",
   "days": [
     {
-      "date": "2026-09-29",
-      "totalChecks": 5,
-      "successfulChecks": 5,
-      "uptimePercent": 100,
-      "averageLatencyMs": 334,
-      "minLatencyMs": 229,
-      "maxLatencyMs": 446,
-      "lastStatusCode": 200,
-      "lastCheckedAt": "2026-09-29T22:46:51.942Z",
-      "lastTlsDaysToExpiry": 62,
-      "incidents": 0
-    },
-    {
       "date": "2026-09-30",
       "totalChecks": 5,
       "successfulChecks": 5,
@@ -1171,6 +1158,19 @@
       "lastCheckedAt": "2026-12-27T21:13:17.652Z",
       "lastTlsDaysToExpiry": 32,
       "incidents": 0
+    },
+    {
+      "date": "2026-12-28",
+      "totalChecks": 1,
+      "successfulChecks": 1,
+      "uptimePercent": 100,
+      "averageLatencyMs": 315,
+      "minLatencyMs": 315,
+      "maxLatencyMs": 315,
+      "lastStatusCode": 200,
+      "lastCheckedAt": "2026-12-28T01:26:59.845Z",
+      "lastTlsDaysToExpiry": 31,
+      "incidents": 0
     }
   ],
   "incidentState": {
@@ -1182,13 +1182,13 @@
   "lastResult": {
     "name": "Website",
     "url": "https://adriasancheza.com",
-    "timestamp": "2026-12-27T21:13:17.652Z",
+    "timestamp": "2026-12-28T01:26:59.845Z",
     "ok": true,
     "statusCode": 200,
-    "responseTimeMs": 325,
+    "responseTimeMs": 315,
     "error": null,
     "tls": {
-      "daysToExpiry": 32,
+      "daysToExpiry": 31,
       "validTo": "2027-01-28T21:59:27.000Z"
     }
   }
